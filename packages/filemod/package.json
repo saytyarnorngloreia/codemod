@@ -28,7 +28,7 @@
     "memfs": "^4.6.0",
     "glob": "catalog:",
     "ts-node": "10.9.1",
-    "vitest": "^1.0.1",
+    "vitest": "^1.6.1",
     "@vitest/coverage-v8": "catalog:"
   }
 }

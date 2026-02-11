@@ -33,7 +33,7 @@
     "@types/jscodeshift": "^0.11.11",
     "@types/node": "20.8.5",
     "@vitest/coverage-v8": "catalog:",
-    "vitest": "^1.0.1"
+    "vitest": "^1.6.1"
   },
   "dependencies": {
     "@ast-grep/cli": "catalog:",
@@ -52,7 +52,7 @@
     "underscore": "catalog:",
     "@svgr/hast-util-to-babel-ast": "catalog:",
     "@vue/compiler-sfc": "catalog:",
-    "esbuild": "^0.23.0",
+    "esbuild": "^0.25.0",
     "glob": "catalog:",
     "js-yaml": "catalog:",
     "jscodeshift": "^0.16.1",

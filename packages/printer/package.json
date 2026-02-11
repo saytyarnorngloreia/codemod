@@ -30,7 +30,7 @@
     "@types/cli-progress": "catalog:",
     "@types/node": "20.8.5",
     "@vitest/coverage-v8": "catalog:",
-    "vitest": "^1.0.1"
+    "vitest": "^1.6.1"
   },
   "dependencies": {
     "boxen": "catalog:",
