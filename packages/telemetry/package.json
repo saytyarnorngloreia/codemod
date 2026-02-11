@@ -28,7 +28,7 @@
     "@vitest/coverage-v8": "catalog:",
     "csv-parser": "catalog:",
     "ts-node": "10.9.1",
-    "vitest": "^1.0.1"
+    "vitest": "^1.6.1"
   },
   "dependencies": {
     "applicationinsights": "catalog:",

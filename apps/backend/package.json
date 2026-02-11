@@ -22,14 +22,14 @@
     "@types/supertest": "catalog:",
     "@types/ws": "catalog:",
     "dotenv-cli": "catalog:",
-    "esbuild": "^0.19.12",
+    "esbuild": "^0.25.0",
     "esbuild-plugin-copy": "catalog:",
     "fastify-plugin": "catalog:",
     "nodemon": "3.0.2",
     "supertest": "catalog:",
     "ts-node": "10.9.2",
     "tsx": "^4.7.1",
-    "vitest": "1.1.0"
+    "vitest": "1.6.1"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "catalog:",
@@ -45,7 +45,7 @@
     "@slack/web-api": "catalog:",
     "@types/tar": "catalog:",
     "@unkey/api": "catalog:",
-    "ai": "4.0.12",
+    "ai": "5.0.52",
     "axios": "catalog:",
     "bullmq": "catalog:",
     "chatgpt": "catalog:",
