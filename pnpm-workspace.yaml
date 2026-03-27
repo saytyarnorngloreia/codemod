@@ -307,7 +307,7 @@ catalog:
     webpack-cli: 5.1.4
     wrap-ansi: ^9.0.0
     ws: ^8.18.0
-    yaml: ^2.4.5
+    yaml: ^1.10.3
     yargs: ^17.6.2
     zod: 3.22.3
     zustand: ^4.5.2
