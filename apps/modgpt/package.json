@@ -15,7 +15,7 @@
     "@fastify/cors": "catalog:",
     "@fastify/multipart": "catalog:",
     "@fastify/rate-limit": "catalog:",
-    "ai": "2.2.29",
+    "ai": "5.0.52",
     "axios": "catalog:",
     "chatgpt": "catalog:",
     "dotenv": "catalog:",

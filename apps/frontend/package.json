@@ -76,7 +76,7 @@
     "@types/ramda": "catalog:",
     "@vercel/analytics": "catalog:",
     "@vercel/stega": "catalog:",
-    "ai": "^2.1.32",
+    "ai": "^5.0.52",
     "ast-node-builder": "catalog:",
     "ast-types": "catalog:",
     "axios": "catalog:",

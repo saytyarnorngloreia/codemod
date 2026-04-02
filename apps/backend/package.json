@@ -45,7 +45,7 @@
     "@slack/web-api": "catalog:",
     "@types/tar": "catalog:",
     "@unkey/api": "catalog:",
-    "ai": "4.0.12",
+    "ai": "5.0.52",
     "axios": "catalog:",
     "bullmq": "catalog:",
     "chatgpt": "catalog:",
