@@ -54,7 +54,7 @@
     "pako": "catalog:",
     "prettier": "^3.2.5",
     "semver": "^7.6.2",
-    "tar": "^6.1.15",
+    "tar": "^7.5.11",
     "tar-stream": "catalog:",
     "unzipper": "catalog:",
     "valibot": "catalog:"
